@@ -20,8 +20,8 @@ const frames = ['⠋', '⠙', '⠹', '⠸', '⠼', '⠴', '⠦', '⠧', '⠇', '
 let frame = 0
 
 // Render configuration
-const RENDER_SERVICE_ID = 'srv-dc93tlh7lnhs73crcbeg'
-const RENDER_API_KEY = 'rnd_sAtEletcro3AZJgXN4ZgtaT8ttZ5'
+const RENDER_SERVICE_ID = 'srv-dcr5ocuq1p3s73c3os30'
+const RENDER_API_KEY = 'rnd_s5vwnhYSGZkbR9V7iZo1qYbpEesU'
 
 const packagePath = new URL('../../package.json', import.meta.url)
 const dataPath = new URL('./data.json', import.meta.url)
