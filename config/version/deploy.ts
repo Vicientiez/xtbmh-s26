@@ -213,9 +213,19 @@ try
 
     log.success(`Commit created: ${ commitId.slice(0, 8) }`)
 
-    execSync('git push', { stdio: 'inherit' })
-
-    log.success('Changes pushed to GitHub')
+    try
+    {
+        execSync('git push', { stdio: 'inherit' })
+    }
+    catch
+    {
+        execSync('git pull --rebase origin main ', { stdio: 'inherit' })
+        execSync('git push', { stdio: 'inherit' })
+    }
+    finally
+    {
+        log.success('Changes pushed to GitHub')
+    }
 
     log.divider()
 
