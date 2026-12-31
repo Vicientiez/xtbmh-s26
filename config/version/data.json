@@ -2,11 +2,9 @@
   "versions": [
     {
       "path": "26.12.31",
-      "log": []
-    },
-    {
-      "path": "26.12.31.1",
-      "log": []
+      "log": [
+        "Test deploy"
+      ]
     }
   ]
 }

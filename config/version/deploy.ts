@@ -220,7 +220,7 @@ try
     catch
     {
         execSync('git pull --rebase origin main ', { stdio: 'inherit' })
-        execSync('git push', { stdio: 'inherit' })
+        execSync('git push --set-upstream origin main', { stdio: 'inherit' })
     }
     finally
     {
