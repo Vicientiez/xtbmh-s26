@@ -20,7 +20,7 @@ const frames = ['⠋', '⠙', '⠹', '⠸', '⠼', '⠴', '⠦', '⠧', '⠇', '
 let frame = 0
 
 // Render configuration
-const RENDER_SERVICE_ID = 'srv-dcr5ocuq1p3s73c3os30'
+const RENDER_SERVICE_ID = 'srv-dcr5srjl550s73e7sps0'
 const RENDER_API_KEY = 'rnd_s5vwnhYSGZkbR9V7iZo1qYbpEesU'
 
 const packagePath = new URL('../../package.json', import.meta.url)
@@ -234,7 +234,7 @@ try
     console.log()
 
     console.log(`${ colors.bold('Project Console:')} https://dashboard.render.com/web/${ RENDER_SERVICE_ID }`)
-    console.log(`${ colors.bold('Hosting URL:')} https://vicientiez.onrender.com`)
+    console.log(`${ colors.bold('Hosting URL:')} https://mouse-hunter.onrender.com`)
 
     console.log()
 
