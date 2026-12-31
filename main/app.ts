@@ -12,6 +12,7 @@ import countRouter from '../routes/count'
 import authenticationRouter from '../routes/authentication'
 import storageRouter from '../routes/storage.ts'
 import filterRouter from '../routes/filter'
+import boxesRouter from '../routes/boxes'
 
 import multer from 'multer'
 
@@ -62,11 +63,8 @@ app.use(session({ secret: 'Dark Artistry', resave: false, saveUninitialized: tru
 app.use(multer({storage: multer.memoryStorage()}).single('file'))
 app.use(convert)
 
-app.use('/users', usersRouter)
-app.use('/count', countRouter)
-app.use('/authentication', authenticationRouter)
+app.use('/boxes', boxesRouter)
 app.use('/storage/:type/:folder', storageRouter)
-app.use('/filter', filterRouter)
 
 app.use('/', indexRouter)
 
