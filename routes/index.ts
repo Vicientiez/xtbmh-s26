@@ -48,8 +48,8 @@ const AFTER: RequestHandler = async (req, res) =>
 
   res.json(Success.Add)}
 
-router.get('/before/:id', ...middleware.BEFORE, BEFORE)
-router.get('/after/:id', ...middleware.AFTER, AFTER)
+router.post('/before/:id', ...middleware.BEFORE, BEFORE)
+router.post('/after/:id', ...middleware.AFTER, AFTER)
 router.get('/', GET)
 
 export default router

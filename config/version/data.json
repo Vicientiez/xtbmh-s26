@@ -17,6 +17,12 @@
       "log": [
         "Thêm tải ảnh"
       ]
+    },
+    {
+      "path": "27.1.1.2",
+      "log": [
+        "Sửa lỗi POST GET"
+      ]
     }
   ]
 }
