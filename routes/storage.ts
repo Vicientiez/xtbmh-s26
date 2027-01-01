@@ -13,6 +13,6 @@ const GET: DataHandler = async (req, res) =>
     bucket(type, folder).openDownloadStream(file._id).pipe(res)
 }
 
-router.get('/:id', ...middleware.GET, GET)
+router.get('/:type/:folder/:id', ...middleware.GET, GET)
 
 export default router

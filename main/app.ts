@@ -60,7 +60,7 @@ app.use(multer({storage: multer.memoryStorage()}).single('file'))
 app.use(convert)
 
 app.use('/boxes', boxesRouter)
-app.use('/storage/:type/:folder', storageRouter)
+app.use('/storage', storageRouter)
 
 app.use('/', indexRouter)
 

@@ -82,7 +82,7 @@ class Storage
             {
                 const uploadStream = bucket(type, this.collection).openUploadStream(this.url.originalname, { metadata: { contentType: this.url.mimetype }})
                 await pipeline(Readable.from([this.url.buffer]), uploadStream)
-                return `${ type }/${ this.collection }/${ uploadStream.id.toString() }`
+                return `storage/${ type }/${ this.collection }/${ uploadStream.id.toString() }`
             }
             catch (error)
             {
