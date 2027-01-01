@@ -11,6 +11,12 @@
       "log": [
         "Thêm xoá sửa hộp chuột"
       ]
+    },
+    {
+      "path": "27.1.1.1",
+      "log": [
+        "Thêm tải ảnh"
+      ]
     }
   ]
 }
