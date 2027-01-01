@@ -1,5 +1,7 @@
 import express, { RequestHandler } from 'express'
 import Boxes from '../database/collections/boxes'
+import Task from '../database/collections/task'
+
 import { DataHandler } from "../middlewares"
 import middleware from '../middlewares/boxes'
 
@@ -14,7 +16,8 @@ const ALL: RequestHandler = async (_, res) =>
 const ONE: DataHandler<Boxes> = async (_, res) =>
 {
     const box = res.locals.data
-    res.json(box)
+    const task = await Task.find({ filter: { box: box.id } })
+    res.json({ ...box, task })
 }
 
 

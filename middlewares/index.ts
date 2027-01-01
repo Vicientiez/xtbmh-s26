@@ -70,8 +70,6 @@ class File
         {
             const { id, type, folder } = req.params
 
-            console.log(id, type, folder)
-
             const files = await bucket(type, folder).find({ _id: new ObjectId(id) }).toArray()
             if (!files.length) next(Error.NotFound({ file: id }))
             else
